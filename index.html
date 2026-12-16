@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14532d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="NYC Trip">
+  <title>NYC Holiday Trip</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <h1 id="trip-title">NYC Holiday Trip</h1>
+        <p class="dates" id="trip-dates"></p>
+      </div>
+      <span class="status" id="status" role="status">Checking offline...</span>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist" aria-label="Trip days"></nav>
+  </header>
+
+  <div id="update" class="update" hidden>
+    A newer version of this guide is ready. <button type="button" id="reload">Refresh</button>
+  </div>
+
+  <main id="main"></main>
+
+  <noscript><p class="wrap">This guide needs JavaScript turned on.</p></noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
